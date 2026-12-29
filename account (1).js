@@ -1,5 +1,5 @@
 // =======================================================
-// WEBSITE NAME (BOU CHOR TOPUP)
+// WEBSITE NAME (CHOR TOPUP)
 // =======================================================
 var website_name = "BOU CHOR TOP-UP";
 
